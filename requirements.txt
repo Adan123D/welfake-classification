@@ -1,0 +1,10 @@
+jupyterlab
+numpy
+pandas
+matplotlib
+wordcloud
+nltk
+scikit-learn
+joblib
+torch
+deap
